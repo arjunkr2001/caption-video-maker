@@ -1,0 +1,4 @@
+Python’s
+argparse module uses    naming conventions to map 
+the command-line flags you   define to the attributes 
+of the object returned by parse_args().
